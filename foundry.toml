@@ -1,0 +1,23 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+cache_path = "cache"
+
+# Fuzz configuration
+[fuzz]
+runs = 1000
+seed = "0x0000000000000000000000000000000000000000000000000000000000000001"
+
+# Invariant configuration
+[invariant]
+runs = 256
+depth = 15
+call_override = false
+
+# Gas reporting
+gas_reports = ["*"]
+
+# Fork URL (set via environment variable)
+# eth_rpc_url = "${ETH_RPC_URL}"
